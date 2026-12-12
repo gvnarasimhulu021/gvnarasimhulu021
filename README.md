@@ -41,11 +41,6 @@
 - Configured automated email notifications using **Brevo** and **Google Apps Script**
 - **Tech Stack:** Java 17, Spring Boot 3, PostgreSQL, React, JWT, Render, Vercel
 
-#### 🔹 MyChat – Real-Time Web Chat Application
-- Interactive real-time messaging web application featuring **email OTP registration**, photo sharing, and user profiles
-- Built live **online/last-seen status indicators** and message **read receipts**
-- **Tech Stack:** Java 17, Spring Boot 3, React (Vite), Tailwind CSS, REST APIs
-
 #### 🔹 [FarmConnect](https://github.com/gvnarasimhulu021/FarmConnect) – Agricultural Web UI
 - Responsive web interface tailored for agricultural services and rural connectivity
 - **Tech Stack:** HTML5, CSS3, JavaScript
@@ -53,6 +48,6 @@
 ---
 
 ### 🌐 Connect With Me
-- 📧 **Email:** [narasimhulugv021@gmail.com](mailto:narasimhulugv021@gmail.com)
+- 📧 **Email:** [venkatanarasimhulu021@gmail.com](mailto:venkatanarasimhulu021@gmail.com)
 - 💻 **GitHub:** [github.com/gvnarasimhulu021](https://github.com/gvnarasimhulu021)
-- 📍 **Location:** Vempalli, Andhra Pradesh, India (Open to Remote & Hybrid)
+- 📍 **Location:** Bengaluru, Karnataka, India (Open to Remote & Hybrid)
